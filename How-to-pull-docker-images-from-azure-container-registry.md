@@ -2,6 +2,10 @@
 
 First, we need to enable access keys by going to Azure container registry --> access keys --> enable admin user
 
-docker login mycontainerregistry99402.azurecr.io --username mycontainerregistry99402 --password "/dp9gCT2P10eFU6Ddu+NsF47g7hjU1hD"
+docker login digitalclipboardregistry.azurecr.io --username DigitalClipboardRegistry --password "onMxgWb9DlMeMgIgHs81/wUYfJcq4B8m"
+
+Then pull the images by using below command.
+
+docker pull digitalclipboardregistry.azurecr.io/digitalclipboard/ishout:latest
 
 docker save busybox > busybox.tar
